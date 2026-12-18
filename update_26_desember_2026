@@ -70,18 +70,18 @@ https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
   
 
 LIGA 2 INDONESIA
-*EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSok1szZnkGJlc4alE1qEz48-B93lFRO1ry9jF_StzpBnRDQwrgKYODaE0&s=10" group-logo="" group-title="EVENT 013/DESEMBER/2026", 15:30 WIB PSBS Biak vs Persiba Balikpapan
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSok1szZnkGJlc4alE1qEz48-B93lFRO1ry9jF_StzpBnRDQwrgKYODaE0&s=10" group-logo="" group-title="EVENT 018/DESEMBER/2026", 15:30 WIB Rans Nusantara FC vs Persis Solo FC
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://tg1s1gr4ugmtwgczdrpbufa3unmmcpf5gkce.100ycdn.com/live1.quickscoreboardz.com/live/channel3/playlist.m3u8?wsSecret=d30d92d7d82471ea3742f3efc94ebef1&wsABSTime=1797190804&wsSession=6e2304404cec924123578016-179714760997306&wsIPSercert=0d8d6dedc3accde01f74c9cfe4fb8da9&wsBindIP=2&wsserid=1168311488344110126
+https://tg1x6gr5domt1gc41hctogezdncbufisg17ufgr.100ycdn.com/live1.quickscoreboardz.com/live/channel4/playlist.m3u8?wsSecret=9b5d299539fec80b7109cb32ec2f3bf2&wsABSTime=1797630679&wsSession=2a5eb912436433b3e17a58d1-179758748209004&wsIPSercert=7bff16303eb49f1fb7d801680791366f&wsBindIP=2&wsserid=1168240905481973236
 
-  
+
+
 <===INDONESIA WOMENS LEAGUE======>  
   
 LIGA 2 INDONESIA
 *EXTINF:-1 tvg-logo="https://assets.ileague.id/uploads/images/press/IWL-2026-27-Gandeng-TVRI-dan-RANS-Entertainment-untuk-Perluas-Jangkauan-Kompetisi-1792033216.png" group-logo="" group-title="EVENT 012/DESEMBER/2026", 19:00 WIB (Women) Persita Tangerang vs Bekasi City
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://tg1r6gr5domt1gc41hctogezdncbufisg17ufgr.100ycdn.com/live1.quickscoreboardz.com/live/channel23/playlist.m3u8?wsSecret=bdf6505d293a8c9121f00536d9846083&wsABSTime=1797110388&wsSession=7e4d56b511e963d812c9fcb8-179706719802982&wsIPSercert=0d8d6dedc3accde01f74c9cfe4fb8da9&wsBindIP=2&wsserid=1168240905488264804
-    
+https://tg1x6gr5domt1gc41hctogezdncbufisg17ufgr.100ycdn.com/live1.quickscoreboardz.com/live/channel4/playlist.m3u8?wsSecret=9b5d299539fec80b7109cb32ec2f3bf2&wsABSTime=1797630679&wsSession=2a5eb912436433b3e17a58d1-179758748209004&wsIPSercert=7bff16303eb49f1fb7d801680791366f&wsBindIP=2&wsserid=1168240905481973236
   
   
 <============LIGA SPANYOL======================>
@@ -98,10 +98,7 @@ https://www.livesoccertv.com/id/channels/premier-sports-2/
   
   
 BEIN 1 AU ()
-*EXTINF:-1 tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-id="beINSports1.qa@Indonesia" group-title="EVENT 014/DESEMBER/2026" tvg-logo="https://iili.io/FtSMHX9.jpg" group-logo="", 03:00 WIB Real Madrid vs Osasuna
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+*EXTINF:-1 tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-id="beINSports1.qa@Indonesia" group-title="EVENT 014/DESEMBER/2026" tvg-logo="https://iili.io/FtSMHX9.jpg" group-logo="", 03:00 WIB Real Mative.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
 
