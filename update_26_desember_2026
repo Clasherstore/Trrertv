@@ -204,7 +204,7 @@ https://www.livesoccertv.com/id/channels/indovision-soccer-channel/
   
   
 BUNDES LIGA JERMAN BEIN SPORTS 1 
-*EXTINF:-1 group-logo="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6dZz4dwhCQdZoVvmE09Jo3X3JSFiHPRwU8jHQaDXVEw&s=10 group-title="EVENT 04/DESEMBER/2026", 02:30 WIB Bayern München vs Paderborn  
+#EXTINF:-1 group-logo="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6dZz4dwhCQdZoVvmE09Jo3X3JSFiHPRwU8jHQaDXVEw&s=10 group-title="EVENT 019/DESEMBER/2026", 02:30 WIB Bayern München vs Werder Bremen  
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
