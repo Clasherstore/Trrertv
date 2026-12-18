@@ -168,7 +168,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
     
 
 LIGA SERIE A ITALIA (BEIN 3 AU) 
-*EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTst0YaeFdiM9kKO7YWTj2LUnNJaAS1VNpaU_pMOtYRqmf-XwzNS3-twLmn&s=10" group-title="EVENT 015/DESEMBER/2026", 02:45 WIB Juventus vs Monza
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTst0YaeFdiM9kKO7YWTj2LUnNJaAS1VNpaU_pMOtYRqmf-XwzNS3-twLmn&s=10" group-title="EVENT 019/DESEMBER/2026", 02:45 WIB Lecce vs Internazionale
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
