@@ -23,39 +23,6 @@ rimwork(ijo) : 7 Januari 2027
 https://raw.githubusercontent.com/Bluestraveller13/super-duper-spork/refs/heads/main/KITKATJOSS
 
 
-LIGA SPANYOL (BEIN 2 au)
-#EXTINF:-1 tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-id="beINSports1.qa@Indonesia" group-title="EVENT 020/DESEMBER/2026" tvg-logo="https://iili.io/FtSMHX9.jpg" group-logo="", 20:00 WIB Rayo Vallecano vs Malaga
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-
-
-COUPE DE FRANCE ()
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS328Ul--QQ9yc-kO7bgohhQ0RyuCOkHzdVkLE8JgFG2fL11RW7EEEkuq0&s=10" group-logo="" group-title="EVENT 020/DESEMBER/2026", 20:45 WIB Valenciennes vs LOSC Lille
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://tg1z1gr4ugmtwgczdqcbqgr5dommcpf5gkce.100ycdn.com/live1.quickscoreboardz.com/live/channel33/playlist.m3u8?wsSecret=4143cdeb38710ec1f030664438c958e4&wsABSTime=1797814124&wsSession=ef1dcab43bffa5d39bdf5857-179777092676778&wsIPSercert=fe302da5a53fcf9e8f6c531f5202e477&wsBindIP=2&wsserid=1168312122711050816
-  
-
-LIGA SPANYOL (BEIN 2 au)
-#EXTINF:-1 tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-id="beINSports1.qa@Indonesia" group-title="EVENT 021/DESEMBER/2026" tvg-logo="https://iili.io/FtSMHX9.jpg" group-logo="", 03:00 WIB Deportivo La Coruña vs Real Madrid
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-
-
-LIGA BELANDA (sportdigi)
-#EXTINF:-1 tvg-logo="https://cdn.antaranews.com/cache/1200x800/2020/09/14/20200914-logo-eredivisie.jpg" group-logo="" group-title="EVENT 020/DESEMBER/2026", 22:45 WIB Go Ahead Eagles vs Ajax
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
- 
-  
 
 <=================== RADIO =============================>
 
