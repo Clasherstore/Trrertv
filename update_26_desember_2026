@@ -23,31 +23,6 @@ rimwork(ijo) : 7 Januari 2027
 https://raw.githubusercontent.com/Bluestraveller13/super-duper-spork/refs/heads/main/KITKATJOSS
 
 
-
-LIGA 1 INDONESIA
-#EXTINF:-1 group-logo="" tvg-logo="https://akcdn.detik.net.id/community/media/visual/2025/08/04/logo-indonesia-super-league-1754282529163_169.png?w=600&q=90" group-title="EVENT 020/DESEMBER/2026", 15:30 WIB Arema Malang vs Persib Bandung
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel6.m3u8   
-
-
-LIGA 1 INDONESIA
-#EXTINF:-1 group-logo="" tvg-logo="https://akcdn.detik.net.id/community/media/visual/2025/08/04/logo-indonesia-super-league-1754282529163_169.png?w=600&q=90" group-title="EVENT 020/DESEMBER/2026", 15:30 WIB Bhayangkara FC vs Borneo FC
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://live3979.zundrixmediapipeline.com/live/channel11.m3u8   
-
-
-LIGA 2 INDONESIA
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSok1szZnkGJlc4alE1qEz48-B93lFRO1ry9jF_StzpBnRDQwrgKYODaE0&s=10" group-logo="" group-title="EVENT 020/DESEMBER/2026", 15:30 WIB PSPS Riau vs Sumsel United
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://tg1z1gr4ugmtwgczdqcbqgr5dommcpf5gkce.100ycdn.com/live1.quickscoreboardz.com/live/channel3/playlist.m3u8?wsSecret=7286ba042b64e950a5f073715299725a&wsABSTime=1797799658&wsSession=ef1dcab43bffa5d39bdf5857-179775646190480&wsIPSercert=caff0be628dfe424183792c6246abf3b&wsBindIP=2&wsserid=1168312122711050816
-
-
-LIGA 2 INDONESIA
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSok1szZnkGJlc4alE1qEz48-B93lFRO1ry9jF_StzpBnRDQwrgKYODaE0&s=10" group-logo="" group-title="EVENT 020/DESEMBER/2026", 15:30 WIB Barito Putra vs PSBS Biak
-#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
-https://tg1z1gr4ugmtwgczdqcbqgr5dommcpf5gkce.100ycdn.com/live1.quickscoreboardz.com/live/channel4/playlist.m3u8?wsSecret=3799995141bf3e89f7d524ca80f8a793&wsABSTime=1797800206&wsSession=0ddf84f0252267f1bb8682c1-179775702184911&wsIPSercert=caff0be628dfe424183792c6246abf3b&wsBindIP=2&wsserid=1168312122738314402
-
-
 LIGA SPANYOL (BEIN 2 au)
 #EXTINF:-1 tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-id="beINSports1.qa@Indonesia" group-title="EVENT 020/DESEMBER/2026" tvg-logo="https://iili.io/FtSMHX9.jpg" group-logo="", 20:00 WIB Rayo Vallecano vs Malaga
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -55,6 +30,12 @@ LIGA SPANYOL (BEIN 2 au)
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
+
+COUPE DE FRANCE ()
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS328Ul--QQ9yc-kO7bgohhQ0RyuCOkHzdVkLE8JgFG2fL11RW7EEEkuq0&s=10" group-logo="" group-title="EVENT 020/DESEMBER/2026", 20:45 WIB Valenciennes vs LOSC Lille
+#EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
+https://tg1z1gr4ugmtwgczdqcbqgr5dommcpf5gkce.100ycdn.com/live1.quickscoreboardz.com/live/channel33/playlist.m3u8?wsSecret=4143cdeb38710ec1f030664438c958e4&wsABSTime=1797814124&wsSession=ef1dcab43bffa5d39bdf5857-179777092676778&wsIPSercert=fe302da5a53fcf9e8f6c531f5202e477&wsBindIP=2&wsserid=1168312122711050816
   
 
 LIGA SPANYOL (BEIN 2 au)
