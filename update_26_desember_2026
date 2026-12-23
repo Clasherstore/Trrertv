@@ -23,6 +23,20 @@ rimwork(ijo) : 7 Januari 2027
 https://raw.githubusercontent.com/Bluestraveller13/super-duper-spork/refs/heads/main/KITKATJOSS
 
 
+SAUDI SUPER CUP=>
+  
+  
+  
+SAUDI SUPER CUP (SPORTDIGI FUSTBOL)
+#EXTINF:-1 tvg-url="https://epg.pw/api/epg.xml?lang=en&timezone=RXVyb3BlL1ZpZW5uYQ%3D%3D&date=20261120&channel_id=438441" tvg-logo="https://upload.wikimedia.org/wikipedia/id/f/f6/Saudi_Super_Cup_Logo%281%29.jpg?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=original" group-logo="" group-title="EVENT 023/DESEMBER/2026", 23:00 WIB Al-Ahli vs Al Nassr
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+
+
 BASKET NBA (KOBE)
 #EXTINF:-1 tvg-logo="https://i0.wp.com/ring-basket.com/wp-content/uploads/2025/07/logo_NBA.jpg?fit=651%2C396&ssl=1&w=640" group-logo="https://i0.wp.com/ring-basket.com/wp-content/uploads/2025/07/logo_NBA.jpg?fit=651%2C396&ssl=1&w=640" group-title="NBA 2026", CHANNEL 27 NBA
 #EXTVLCOPT:http-referrer=https://xl365.domainkqt.cc/
@@ -52,7 +66,6 @@ https://live3979.zundrixmediapipeline.com/live/channel29.m3u8
 BASKET NBA (ALAN)
 #EXTINF:-1 tvg-logo="https://i0.wp.com/ring-basket.com/wp-content/uploads/2025/07/logo_NBA.jpg?fit=651%2C396&ssl=1&w=640" group-logo="https://i0.wp.com/ring-basket.com/wp-content/uploads/2025/07/logo_NBA.jpg?fit=651%2C396&ssl=1&w=640" group-title="NBA 2026", CHANNEL 25 NBA
 https://live3979.zundrixmediapipeline.com/live/channel25.m3u8?wsSecret=1e521c073aed57a92a4db7be6ab9c4f6&wsABSTime=1796413940&wsSession=6caec20e23e8e285dae708be-179637074508936&wsIPSercert=0c591c7066d24915a0bd37902efaa07c&wsBindIP=2&wsserid=1168312122651192169179637074508936&wsIPSercert=0c591c7066d24915a0bd37902efaa07c&wsBindIP=2&wsserid=1168312122651192169
-  
   
   
 
